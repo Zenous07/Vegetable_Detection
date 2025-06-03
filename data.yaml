@@ -1,0 +1,4 @@
+train: E:\Detection\final_dataset\images\train
+val: E:\Detection\final_dataset\images\val
+nc: 21
+names: ['soybeans', 'peas', 'onion', 'potato', 'raddish', 'tomato', 'cabbage', 'carrot', 'Cauliflower', 'chilli', 'corn', 'cucumber', 'eggplant', 'garlic', 'lemon', 'lettuce', 'beetroot', 'bell_pepper', 'Spinach', 'sweet potato', 'turnip']
